@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Viral Video Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🔥 Viral Video Platform</h1>
+
+<!-- AUTH SECTION -->
+<div class="upload-box">
+    <h2>Signup</h2>
+    <input type="text" id="signupUser" placeholder="Username">
+    <input type="password" id="signupPass" placeholder="Password">
+    <button onclick="signup()">Signup</button>
+
+    <h2>Login</h2>
+    <input type="text" id="loginUser" placeholder="Username">
+    <input type="password" id="loginPass" placeholder="Password">
+    <button onclick="login()">Login</button>
+
+    <p id="currentUser"></p>
+</div>
+
+<!-- Upload -->
+<div class="upload-box">
+    <h2>Upload Video</h2>
+    <input type="file" id="videoInput" accept="video/*">
+    <button onclick="uploadVideo()">Upload</button>
+</div>
+
+<h2>🔥 Trending Videos</h2>
+<div id="videoContainer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
